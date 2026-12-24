@@ -10,4 +10,4 @@ costs = 149.90
 booked = False
 
 total = team_count * costs
-print(f" Team {team_name}: {team_count}, {total:.2f}€ gesamt, gebucht {booked}")
+print(total)
