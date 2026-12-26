@@ -1,28 +1,20 @@
-
-
-
 def teamcosts(personen, kosten):
     return personen * kosten
 
-team_count = [4, 7, 2]              # = speichert die Liste unter dem Namen
-allcosts = 0 
-allteam = 0                       # Startwert, einmal vor der Schleife
-budget = 5000
-
+team_count = [4, 7, 2]
+budget = 5000        # Grenze pro Team
+allcosts = 0         # Startwerte für die laufenden Summen
+allteam = 0
 
 for team in team_count:
     result = teamcosts(team, 1200)
     allcosts += result
     allteam += team
+
     if result > budget:
-        print(f"Ein Team mit {team} Personen ist über dem Budget von 5000€ und kostet {result} Euro")
+        diff = result - budget
+        print(f"Team mit {team} Personen: {result} €, {diff} € über dem Budget von {budget} €")
     else:
-        print(f"Ein Team mit {team} Personen ist nicht über dem Budget von 5000€ und kostet {result} Euro")
+        print(f"Team mit {team} Personen: {result} €, im Budget von {budget} €")
 
-
-
-### Trenner ### 
-
-# Weiter mit if: Dein Code trifft jetzt Entscheidungen. Bisher macht die Schleife mit jedem Team dasselbe.
-# Mit if reagiert sie je nach Wert unterschiedlich, wie WENN in Excel.
-
+print(f"Alle Teams zusammen: {allteam} Personen, {allcosts} €")
