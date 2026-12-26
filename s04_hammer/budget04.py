@@ -20,7 +20,7 @@ def teamcosts(personen, kosten):
 for team in teams:
     result = teamcosts(team['personen'], 1200)
     diff = team['budget'] - result
-    if diff > 0:
+    if diff >= 0:
         print(f"Im Budget")
     else:
         print(f"Nicht im Budget")
